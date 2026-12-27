@@ -1,3 +1,9 @@
+<!-- aviso-deprecated -->
+> [!WARNING]
+> **DEPRECATED desde el 27/12/2026. No se usa ni recibe cambios.**
+>
+> **Listo para borrarse.**
+
 <!-- PROJECT LOGO -->
 <p align="center">
   <a href="https://github.com/calcom/cal.com">
